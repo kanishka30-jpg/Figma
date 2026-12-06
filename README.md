@@ -206,6 +206,7 @@ document.getElementById("registerForm").addEventListener("submit", function (e) 
 ```
 # OUTPUT:
 <img width="1890" height="867" alt="event registration" src="https://github.com/user-attachments/assets/d4968244-753d-4fea-91c3-afc38d75e7cf" />
+<img width="1893" height="883" alt="event reg2" src="https://github.com/user-attachments/assets/a12b9c26-6686-4b1c-bbb8-981ebc0cfaf7" />
 
 # RESULT:
 The program to design, develop and deploy a web application for event registration is completed successfully.
