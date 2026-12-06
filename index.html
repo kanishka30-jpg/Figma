@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Innovex 2026 Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Innovex 2026 - Event Registration</h1>
+    <p class="welcome">Hello! Reserve your spot for the biggest campus event.</p>
+
+    <div class="container">
+        <h2>About the Event</h2>
+        <p><b>Event Name:</b> Innovex 2026</p>
+        <p><b>Date:</b> 22 December 2026</p>
+        <p><b>Venue:</b> Main Seminar Hall</p>
+        <p><b>Description:</b> A day of innovation, coding battles, project demos and fun games.</p>
+
+        <hr>
+
+        <h2>Sign Up Here</h2>
+
+        <form id="registerForm">
+            <label>Full Name:</label>
+            <input type="text" id="studentName" placeholder="Type your full name" required>
+
+            <label>Roll Number:</label>
+            <input type="text" id="registerNumber" placeholder="Type your roll number" required>
+
+            <label>Department:</label>
+            <input type="text" id="department" placeholder="Eg: AIML, CSE, ECE" required>
+
+            <label>Email Address:</label>
+            <input type="email" id="email" placeholder="Type your email address" required>
+
+            <label>Mobile Number:</label>
+            <input type="tel" id="phone" placeholder="Type your mobile number" required>
+
+            <label>Choose Event:</label>
+            <select id="event" required>
+                <option value="">Select an event</option>
+                <option value="Hackathon">Hackathon</option>
+                <option value="Project Expo">Project Expo</option>
+                <option value="Tech Quiz">Tech Quiz</option>
+                <option value="Gaming Arena">Gaming Arena</option>
+            </select>
+
+            <button type="submit">Submit Registration</button>
+        </form>
+
+        <p id="message"></p>
+    </div>
+
+    <footer>
+        <p>Designed by KANISHKA M | B.E</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
